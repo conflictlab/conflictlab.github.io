@@ -43,14 +43,8 @@ export default function RootLayout({
         {/* Preload world geometry and warm up tile servers for faster map paint */}
         <link rel="preload" href={`${base}/data/world.topo.json`} as="fetch" crossOrigin="anonymous" />
         <link rel="preload" href={`${base}/data/world.geojson`} as="fetch" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://a.basemaps.cartocdn.com" />
-        <link rel="dns-prefetch" href="https://b.basemaps.cartocdn.com" />
-        <link rel="dns-prefetch" href="https://c.basemaps.cartocdn.com" />
-        <link rel="dns-prefetch" href="https://d.basemaps.cartocdn.com" />
-        <link rel="preconnect" href="https://a.basemaps.cartocdn.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://b.basemaps.cartocdn.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://c.basemaps.cartocdn.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://d.basemaps.cartocdn.com" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://server.arcgisonline.com" />
+        <link rel="preconnect" href="https://server.arcgisonline.com" crossOrigin="anonymous" />
       </head>
       <body className={inter.className}>
         {base && (
