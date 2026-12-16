@@ -623,13 +623,15 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
 #explore .tp{position:sticky;top:76px;max-height:calc(100vh - 170px);overflow:auto;padding-right:6px;scrollbar-width:thin}
 #explore .tp h3{font:500 12px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;position:sticky;top:0;background:#fff;padding:2px 0 6px;z-index:3}
 #explore .tp h3 span{color:var(--ink)}
-#explore .pl{border-left:3px solid #e1e4e8;padding:4px 6px 5px 8px;margin:0 0 4px;font-size:11px;line-height:1.25;cursor:pointer;transition:opacity .2s,background .2s;display:block}
+#explore .pl{border-left:4px solid var(--k);padding:4px 6px 5px 8px;margin:0 0 4px;font-size:11px;line-height:1.25;cursor:pointer;transition:opacity .2s,background .2s;display:block}
 #explore .pl .py{display:inline;font-size:10px;color:var(--muted);margin-right:6px}
 #explore .pl a{color:var(--ink);text-decoration:none;font-weight:500;display:inline}
 #explore .pl a:hover{text-decoration:underline}
 #explore .pl small{display:block;color:var(--muted);font-size:10px;margin-top:1px}
-#explore .pl.on{border-left:5px solid var(--k);background:#f7f8fa;padding-left:6px}
+#explore .pl.on{background:#f1f3f6;box-shadow:inset 0 0 0 1px var(--k)}
 #explore .pl.dim{opacity:.28}
+#explore .pl .vb{display:inline-block;font:600 9.5px var(--mono,ui-monospace,monospace);letter-spacing:.03em;text-transform:uppercase;color:var(--k);border:1px solid var(--k);border-radius:3px;padding:0 4px;margin-right:6px;vertical-align:1px}
+#explore .pl.pp{border-left-style:dashed;color:var(--muted)}#explore .pl .tt{font-weight:500;color:var(--ink)}
 #explore .trc .tr-root{padding-bottom:42px}#explore .trc .tr-root img{width:170px}
 #explore .trc .tr-cols{gap:8px}
 #explore .trc .tr-head{padding:10px 4px 12px}#explore .trc .tr-head b{font-size:15px}#explore .trc .tr-head span{font-size:11.5px}
@@ -702,19 +704,25 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
   function buildTree(){
     if(treeDone||!window.TREE)return;treeDone=true;sides();drawTree();window.addEventListener('resize',lineTree)}
   function sides(){
-    var P=(window.PUBS||[]).filter(function(p){return !p.tool}).sort(function(a,b){return b.y-a.y}),h=Math.ceil(P.length/2);
-    P.forEach(function(p,i){p._i=i});
+    var P=(window.PUBS||[]).filter(function(p){return !p.tool}).sort(function(a,b){return b.y-a.y}),Q=[],seen=[];
+    P.forEach(function(p,i){p._i=i;p._c='#9aa1ab'});
+    (window.TREE||[]).forEach(function(sp){sp.subs.forEach(function(u){if(u.out||u.ppl)return;
+      (u.pubs||[]).forEach(function(p){if(p._i!=null)p._c=sp.col||'#B91C1C'});
+      (u.pipe||[]).forEach(function(r){if(seen.indexOf(r)<0){seen.push(r);r._c=sp.col||'#B91C1C';Q.push(r)}})})});
+    var PP=window.PIPE||{};Object.keys(PP).forEach(function(k){PP[k].forEach(function(r){if(seen.indexOf(r)<0){r._c='#9aa1ab';Q.push(r)}})});
+    Q.forEach(function(r,i){r._i='q'+i});
     function e(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-    function col(l,t){return '<h3>'+t+' <span>'+l.length+'</span></h3>'+l.map(function(p){return '<div class="pl" data-i="'+p._i+'"><span class="py">'+e(p.y)+'</span><a href="'+p.u+'" rel="noopener">'+e(p.t)+'</a><small>'+e(p.a)+' · '+e(p.v)+'</small></div>'}).join('')}
-    $('tp-l').innerHTML=col(P.slice(0,h),'Publications, newest first');$('tp-r').innerHTML=col(P.slice(h),'Publications, older');
-    [].forEach.call(R.querySelectorAll('.pl'),function(x){x.onclick=function(ev){if(ev.target.tagName==='A')return;var p=P[+x.dataset.i],S=window.TREE;
-      for(var a=0;a<S.length;a++)for(var b=0;b<S[a].subs.length;b++){var u=S[a].subs[b];if(!u.out&&!u.ppl&&(u.pubs||[]).indexOf(p)>=0){TS.a=a;TS.b=b;drawTree();return}}}})
+    var VB={'ACM Digital Library':'ACM','CEPR Policy Insight 135':'CEPR','Conflict Management and Peace Science':'CMPS','EPJ Data Science':'EPJ DS','European Journal of Political Research':'EJPR','HICSS-59':'HICSS','ICASSP':'ICASSP','ICML (PMLR)':'ICML','IEEE Big Data':'IEEE BD','International Interactions':'Int. Inter.','International Studies Quarterly':'ISQ','Journal of Computational Science':'J. Comp. Sci.','Journal of Contemporary China':'JCC','Journal of Forecasting':'J. Forecast.','Journal of Peace Research':'JPR','Political Analysis':'Pol. Anal.','Political Science Research and Methods':'PSRM','R package':'R pkg','Scientific Reports':'Sci. Rep.','Social Science Quarterly':'SSQ','Statistics':'Statistics'};
+    $('tp-l').innerHTML=P.map(function(p){return '<div class="pl" data-i="'+p._i+'" style="--k:'+p._c+'"><span class="py">'+e(p.y)+'</span><span class="vb">'+e(VB[p.v]||p.v)+'</span><a href="'+p.u+'" rel="noopener">'+e(p.t)+'</a><small>'+e(p.a)+' · '+e(p.v)+'</small></div>'}).join('');
+    $('tp-r').innerHTML=Q.map(function(r){return '<div class="pl pp" data-i="'+r._i+'" style="--k:'+r._c+'"><span class="py">in prep.</span><span class="tt">'+e(r[0])+'</span>'+(r[1]?'<small>'+e(r[1])+'</small>':'')+'</div>'}).join('');
+    [].forEach.call(R.querySelectorAll('.pl'),function(x){x.onclick=function(ev){if(ev.target.tagName==='A')return;var q=String(x.dataset.i).charAt(0)==='q',it=q?Q[+x.dataset.i.slice(1)]:P[+x.dataset.i],S=window.TREE;
+      for(var a=0;a<S.length;a++)for(var b=0;b<S[a].subs.length;b++){var u=S[a].subs[b];if(!u.out&&!u.ppl&&((q?u.pipe:u.pubs)||[]).indexOf(it)>=0){TS.a=a;TS.b=b;drawTree();return}}}})
   }
   function hl(){
     var S=window.TREE,sp=TS.a!==null?S[TS.a]:null,sb=sp&&TS.b!==null?sp.subs[TS.b]:null,ids={},n=0;
-    (sb?[sb]:sp?sp.subs:[]).forEach(function(u){if(u.out||u.ppl)return;(u.pubs||[]).forEach(function(p){if(p._i!=null){ids[p._i]=1;n++}})});
+    (sb?[sb]:sp?sp.subs:[]).forEach(function(u){if(u.out||u.ppl)return;(u.pubs||[]).concat(u.pipe||[]).forEach(function(p){if(p._i!=null){ids[p._i]=1;n++}})});
     var col=sp?(sp.col||'#B91C1C'):'#B91C1C';
-    [].forEach.call(R.querySelectorAll('.pl'),function(x){var on=!!ids[x.dataset.i];x.classList.toggle('on',on);x.classList.toggle('dim',n>0&&!on);x.style.setProperty('--k',col)});
+    [].forEach.call(R.querySelectorAll('.pl'),function(x){var on=!!ids[x.dataset.i];x.classList.toggle('on',on);x.classList.toggle('dim',n>0&&!on);});
     ['tp-l','tp-r'].forEach(function(id){var P=$(id),f=P.querySelector('.pl.on');if(f)P.scrollTo({top:Math.max(0,f.offsetTop-52),behavior:'smooth'});else if(!n)P.scrollTo({top:0,behavior:'smooth'})})
   }
   function drawTree(){['ex-tree','ex-tri-c'].forEach(drawOne);hl()}
