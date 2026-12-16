@@ -1,0 +1,3851 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-01T20:30:56.530Z",
+  "period": "2026-02",
+  "entities": [
+    {
+      "id": "AFGHANISTAN",
+      "name": "Afghanistan",
+      "entityType": "country",
+      "index": 22.5,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 22.5,
+          "p10": 15.8,
+          "p50": 22.5,
+          "p90": 29.3
+        },
+        "3m": {
+          "index": 56.6,
+          "p10": 39.6,
+          "p50": 56.6,
+          "p90": 73.6
+        },
+        "6m": {
+          "index": 36.4,
+          "p10": 25.5,
+          "p50": 36.4,
+          "p90": 47.3
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ALBANIA",
+      "name": "Albania",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ALGERIA",
+      "name": "Algeria",
+      "entityType": "country",
+      "index": 1.2,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 1.2,
+          "p10": 0.8,
+          "p50": 1.2,
+          "p90": 1.5
+        },
+        "3m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.2
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ANGOLA",
+      "name": "Angola",
+      "entityType": "country",
+      "index": 5.2,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 5.2,
+          "p10": 3.6,
+          "p50": 5.2,
+          "p90": 6.8
+        },
+        "3m": {
+          "index": 8.2,
+          "p10": 5.7,
+          "p50": 8.2,
+          "p90": 10.6
+        },
+        "6m": {
+          "index": 5.1,
+          "p10": 3.6,
+          "p50": 5.1,
+          "p90": 6.7
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ARGENTINA",
+      "name": "Argentina",
+      "entityType": "country",
+      "index": 5.1,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 5.1,
+          "p10": 3.6,
+          "p50": 5.1,
+          "p90": 6.7
+        },
+        "3m": {
+          "index": 5.5,
+          "p10": 3.9,
+          "p50": 5.5,
+          "p90": 7.2
+        },
+        "6m": {
+          "index": 3.9,
+          "p10": 2.7,
+          "p50": 3.9,
+          "p90": 5.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ARMENIA",
+      "name": "Armenia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "AUSTRALIA",
+      "name": "Australia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "AUSTRIA",
+      "name": "Austria",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "AZERBAIJAN",
+      "name": "Azerbaijan",
+      "entityType": "country",
+      "index": 2.4,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 2.4,
+          "p10": 1.7,
+          "p50": 2.4,
+          "p90": 3.1
+        },
+        "3m": {
+          "index": 2.5,
+          "p10": 1.7,
+          "p50": 2.5,
+          "p90": 3.2
+        },
+        "6m": {
+          "index": 3.6,
+          "p10": 2.5,
+          "p50": 3.6,
+          "p90": 4.7
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BAHRAIN",
+      "name": "Bahrain",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BANGLADESH",
+      "name": "Bangladesh",
+      "entityType": "country",
+      "index": 21.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 21.0,
+          "p10": 14.7,
+          "p50": 21.0,
+          "p90": 27.3
+        },
+        "3m": {
+          "index": 28.5,
+          "p10": 20.0,
+          "p50": 28.5,
+          "p90": 37.1
+        },
+        "6m": {
+          "index": 23.9,
+          "p10": 16.8,
+          "p50": 23.9,
+          "p90": 31.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BELGIUM",
+      "name": "Belgium",
+      "entityType": "country",
+      "index": 0.6,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.6,
+          "p10": 0.4,
+          "p50": 0.6,
+          "p90": 0.8
+        },
+        "3m": {
+          "index": 0.6,
+          "p10": 0.4,
+          "p50": 0.6,
+          "p90": 0.8
+        },
+        "6m": {
+          "index": 0.9,
+          "p10": 0.6,
+          "p50": 0.9,
+          "p90": 1.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BENIN",
+      "name": "Benin",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 5.6,
+          "p10": 3.9,
+          "p50": 5.6,
+          "p90": 7.3
+        },
+        "6m": {
+          "index": 4.2,
+          "p10": 2.9,
+          "p50": 4.2,
+          "p90": 5.4
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BHUTAN",
+      "name": "Bhutan",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BOLIVIA",
+      "name": "Bolivia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BOSNIA AND HERZ.",
+      "name": "Bosnia and Herz.",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BOTSWANA",
+      "name": "Botswana",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BRAZIL",
+      "name": "Brazil",
+      "entityType": "country",
+      "index": 31.4,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 31.4,
+          "p10": 22.0,
+          "p50": 31.4,
+          "p90": 40.8
+        },
+        "3m": {
+          "index": 35.0,
+          "p10": 24.5,
+          "p50": 35.0,
+          "p90": 45.5
+        },
+        "6m": {
+          "index": 27.1,
+          "p10": 19.0,
+          "p50": 27.1,
+          "p90": 35.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BURKINA FASO",
+      "name": "Burkina Faso",
+      "entityType": "country",
+      "index": 366.0,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 366.0,
+          "p10": 256.2,
+          "p50": 366.0,
+          "p90": 475.8
+        },
+        "3m": {
+          "index": 259.2,
+          "p10": 181.5,
+          "p50": 259.2,
+          "p90": 337.0
+        },
+        "6m": {
+          "index": 333.6,
+          "p10": 233.5,
+          "p50": 333.6,
+          "p90": 433.6
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "BURUNDI",
+      "name": "Burundi",
+      "entityType": "country",
+      "index": 7.6,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 7.6,
+          "p10": 5.3,
+          "p50": 7.6,
+          "p90": 9.9
+        },
+        "3m": {
+          "index": 5.5,
+          "p10": 3.8,
+          "p50": 5.5,
+          "p90": 7.1
+        },
+        "6m": {
+          "index": 5.4,
+          "p10": 3.8,
+          "p50": 5.4,
+          "p90": 7.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "CAMBODIA",
+      "name": "Cambodia",
+      "entityType": "country",
+      "index": 10.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 10.0,
+          "p10": 7.0,
+          "p50": 10.0,
+          "p90": 13.0
+        },
+        "3m": {
+          "index": 15.3,
+          "p10": 10.7,
+          "p50": 15.3,
+          "p90": 19.9
+        },
+        "6m": {
+          "index": 1.3,
+          "p10": 0.9,
+          "p50": 1.3,
+          "p90": 1.7
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "CAMEROON",
+      "name": "Cameroon",
+      "entityType": "country",
+      "index": 39.8,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 39.8,
+          "p10": 27.9,
+          "p50": 39.8,
+          "p90": 51.7
+        },
+        "3m": {
+          "index": 30.2,
+          "p10": 21.1,
+          "p50": 30.2,
+          "p90": 39.2
+        },
+        "6m": {
+          "index": 25.7,
+          "p10": 18.0,
+          "p50": 25.7,
+          "p90": 33.5
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "CANADA",
+      "name": "Canada",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "CENTRAL AFRICAN REP.",
+      "name": "Central African Rep.",
+      "entityType": "country",
+      "index": 33.5,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 33.5,
+          "p10": 23.5,
+          "p50": 33.5,
+          "p90": 43.6
+        },
+        "3m": {
+          "index": 193.8,
+          "p10": 135.7,
+          "p50": 193.8,
+          "p90": 251.9
+        },
+        "6m": {
+          "index": 30.9,
+          "p10": 21.7,
+          "p50": 30.9,
+          "p90": 40.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "CHAD",
+      "name": "Chad",
+      "entityType": "country",
+      "index": 11.4,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 11.4,
+          "p10": 8.0,
+          "p50": 11.4,
+          "p90": 14.8
+        },
+        "3m": {
+          "index": 82.0,
+          "p10": 57.4,
+          "p50": 82.0,
+          "p90": 106.6
+        },
+        "6m": {
+          "index": 47.8,
+          "p10": 33.4,
+          "p50": 47.8,
+          "p90": 62.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "CHINA",
+      "name": "China",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "COLOMBIA",
+      "name": "Colombia",
+      "entityType": "country",
+      "index": 115.3,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 115.3,
+          "p10": 80.7,
+          "p50": 115.3,
+          "p90": 149.9
+        },
+        "3m": {
+          "index": 125.1,
+          "p10": 87.6,
+          "p50": 125.1,
+          "p90": 162.6
+        },
+        "6m": {
+          "index": 120.4,
+          "p10": 84.3,
+          "p50": 120.4,
+          "p90": 156.6
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "COMOROS",
+      "name": "Comoros",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "CONGO",
+      "name": "Congo",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "CROATIA",
+      "name": "Croatia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "DJIBOUTI",
+      "name": "Djibouti",
+      "entityType": "country",
+      "index": 8.8,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 8.8,
+          "p10": 6.2,
+          "p50": 8.8,
+          "p90": 11.5
+        },
+        "3m": {
+          "index": 8.0,
+          "p10": 5.6,
+          "p50": 8.0,
+          "p90": 10.3
+        },
+        "6m": {
+          "index": 8.6,
+          "p10": 6.0,
+          "p50": 8.6,
+          "p90": 11.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "DEM. REP. CONGO",
+      "name": "Dem. Rep. Congo",
+      "entityType": "country",
+      "index": 152.9,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 152.9,
+          "p10": 107.0,
+          "p50": 152.9,
+          "p90": 198.7
+        },
+        "3m": {
+          "index": 153.7,
+          "p10": 107.6,
+          "p50": 153.7,
+          "p90": 199.8
+        },
+        "6m": {
+          "index": 236.6,
+          "p10": 165.7,
+          "p50": 236.6,
+          "p90": 307.6
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ECUADOR",
+      "name": "Ecuador",
+      "entityType": "country",
+      "index": 19.1,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 19.1,
+          "p10": 13.3,
+          "p50": 19.1,
+          "p90": 24.8
+        },
+        "3m": {
+          "index": 51.5,
+          "p10": 36.0,
+          "p50": 51.5,
+          "p90": 66.9
+        },
+        "6m": {
+          "index": 11.8,
+          "p10": 8.3,
+          "p50": 11.8,
+          "p90": 15.3
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "EGYPT",
+      "name": "Egypt",
+      "entityType": "country",
+      "index": 0.2,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.3
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.3
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "EL SALVADOR",
+      "name": "El Salvador",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ERITREA",
+      "name": "Eritrea",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ETHIOPIA",
+      "name": "Ethiopia",
+      "entityType": "country",
+      "index": 183.2,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 183.2,
+          "p10": 128.3,
+          "p50": 183.2,
+          "p90": 238.2
+        },
+        "3m": {
+          "index": 211.2,
+          "p10": 147.9,
+          "p50": 211.2,
+          "p90": 274.6
+        },
+        "6m": {
+          "index": 207.4,
+          "p10": 145.2,
+          "p50": 207.4,
+          "p90": 269.7
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "FRANCE",
+      "name": "France",
+      "entityType": "country",
+      "index": 0.8,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.8,
+          "p10": 0.5,
+          "p50": 0.8,
+          "p90": 1.0
+        },
+        "3m": {
+          "index": 1.0,
+          "p10": 0.7,
+          "p50": 1.0,
+          "p90": 1.3
+        },
+        "6m": {
+          "index": 4.2,
+          "p10": 2.9,
+          "p50": 4.2,
+          "p90": 5.4
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "GAMBIA",
+      "name": "Gambia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "GEORGIA",
+      "name": "Georgia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "GERMANY",
+      "name": "Germany",
+      "entityType": "country",
+      "index": 0.7,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.7,
+          "p10": 0.5,
+          "p50": 0.7,
+          "p90": 1.0
+        },
+        "3m": {
+          "index": 1.2,
+          "p10": 0.8,
+          "p50": 1.2,
+          "p90": 1.5
+        },
+        "6m": {
+          "index": 1.6,
+          "p10": 1.1,
+          "p50": 1.6,
+          "p90": 2.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "GHANA",
+      "name": "Ghana",
+      "entityType": "country",
+      "index": 1.4,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 1.4,
+          "p10": 1.0,
+          "p50": 1.4,
+          "p90": 1.8
+        },
+        "3m": {
+          "index": 3.0,
+          "p10": 2.1,
+          "p50": 3.0,
+          "p90": 3.9
+        },
+        "6m": {
+          "index": 1.3,
+          "p10": 0.9,
+          "p50": 1.3,
+          "p90": 1.7
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "GUATEMALA",
+      "name": "Guatemala",
+      "entityType": "country",
+      "index": 3.1,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 3.1,
+          "p10": 2.2,
+          "p50": 3.1,
+          "p90": 4.0
+        },
+        "3m": {
+          "index": 0.6,
+          "p10": 0.4,
+          "p50": 0.6,
+          "p90": 0.8
+        },
+        "6m": {
+          "index": 3.6,
+          "p10": 2.5,
+          "p50": 3.6,
+          "p90": 4.6
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "GUINEA",
+      "name": "Guinea",
+      "entityType": "country",
+      "index": 0.3,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.3,
+          "p10": 0.2,
+          "p50": 0.3,
+          "p90": 0.3
+        },
+        "3m": {
+          "index": 0.4,
+          "p10": 0.3,
+          "p50": 0.4,
+          "p90": 0.5
+        },
+        "6m": {
+          "index": 0.5,
+          "p10": 0.4,
+          "p50": 0.5,
+          "p90": 0.7
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "GUINEA-BISSAU",
+      "name": "Guinea-Bissau",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "GUYANA",
+      "name": "Guyana",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "HAITI",
+      "name": "Haiti",
+      "entityType": "country",
+      "index": 39.5,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 39.5,
+          "p10": 27.6,
+          "p50": 39.5,
+          "p90": 51.3
+        },
+        "3m": {
+          "index": 47.1,
+          "p10": 33.0,
+          "p50": 47.1,
+          "p90": 61.2
+        },
+        "6m": {
+          "index": 13.8,
+          "p10": 9.6,
+          "p50": 13.8,
+          "p90": 17.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "HONDURAS",
+      "name": "Honduras",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 5.9,
+          "p10": 4.2,
+          "p50": 5.9,
+          "p90": 7.7
+        },
+        "6m": {
+          "index": 3.7,
+          "p10": 2.6,
+          "p50": 3.7,
+          "p90": 4.8
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "INDIA",
+      "name": "India",
+      "entityType": "country",
+      "index": 53.6,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 53.6,
+          "p10": 37.5,
+          "p50": 53.6,
+          "p90": 69.7
+        },
+        "3m": {
+          "index": 56.6,
+          "p10": 39.6,
+          "p50": 56.6,
+          "p90": 73.6
+        },
+        "6m": {
+          "index": 44.6,
+          "p10": 31.3,
+          "p50": 44.6,
+          "p90": 58.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "INDONESIA",
+      "name": "Indonesia",
+      "entityType": "country",
+      "index": 4.6,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 4.6,
+          "p10": 3.2,
+          "p50": 4.6,
+          "p90": 6.0
+        },
+        "3m": {
+          "index": 65.1,
+          "p10": 45.5,
+          "p50": 65.1,
+          "p90": 84.6
+        },
+        "6m": {
+          "index": 7.2,
+          "p10": 5.0,
+          "p50": 7.2,
+          "p90": 9.3
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "IRAN",
+      "name": "Iran",
+      "entityType": "country",
+      "index": 14691.4,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 14691.4,
+          "p10": 10284.0,
+          "p50": 14691.4,
+          "p90": 19098.8
+        },
+        "3m": {
+          "index": 2371.3,
+          "p10": 1659.9,
+          "p50": 2371.3,
+          "p90": 3082.6
+        },
+        "6m": {
+          "index": 4516.1,
+          "p10": 3161.3,
+          "p50": 4516.1,
+          "p90": 5870.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "IRAQ",
+      "name": "Iraq",
+      "entityType": "country",
+      "index": 5.5,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 5.5,
+          "p10": 3.8,
+          "p50": 5.5,
+          "p90": 7.1
+        },
+        "3m": {
+          "index": 5.2,
+          "p10": 3.7,
+          "p50": 5.2,
+          "p90": 6.8
+        },
+        "6m": {
+          "index": 23.0,
+          "p10": 16.1,
+          "p50": 23.0,
+          "p90": 29.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ISRAEL",
+      "name": "Israel",
+      "entityType": "country",
+      "index": 1109.6,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 1109.6,
+          "p10": 776.7,
+          "p50": 1109.6,
+          "p90": 1442.5
+        },
+        "3m": {
+          "index": 414.6,
+          "p10": 290.2,
+          "p50": 414.6,
+          "p90": 539.0
+        },
+        "6m": {
+          "index": 580.6,
+          "p10": 406.4,
+          "p50": 580.6,
+          "p90": 754.8
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ITALY",
+      "name": "Italy",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "C\u00d4TE D'IVOIRE",
+      "name": "C\u00f4te d'Ivoire",
+      "entityType": "country",
+      "index": 8.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 8.0,
+          "p10": 5.6,
+          "p50": 8.0,
+          "p90": 10.4
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "JAMAICA",
+      "name": "Jamaica",
+      "entityType": "country",
+      "index": 0.2,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.3
+        },
+        "3m": {
+          "index": 0.4,
+          "p10": 0.2,
+          "p50": 0.4,
+          "p90": 0.5
+        },
+        "6m": {
+          "index": 1.1,
+          "p10": 0.8,
+          "p50": 1.1,
+          "p90": 1.4
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "JORDAN",
+      "name": "Jordan",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "KENYA",
+      "name": "Kenya",
+      "entityType": "country",
+      "index": 9.5,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 9.5,
+          "p10": 6.6,
+          "p50": 9.5,
+          "p90": 12.3
+        },
+        "3m": {
+          "index": 9.3,
+          "p10": 6.5,
+          "p50": 9.3,
+          "p90": 12.1
+        },
+        "6m": {
+          "index": 12.5,
+          "p10": 8.8,
+          "p50": 12.5,
+          "p90": 16.3
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ESWATINI",
+      "name": "eSwatini",
+      "entityType": "country",
+      "index": 0.3,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.3,
+          "p10": 0.2,
+          "p50": 0.3,
+          "p90": 0.4
+        },
+        "3m": {
+          "index": 0.1,
+          "p10": 0.1,
+          "p50": 0.1,
+          "p90": 0.2
+        },
+        "6m": {
+          "index": 0.1,
+          "p10": 0.1,
+          "p50": 0.1,
+          "p90": 0.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "KUWAIT",
+      "name": "Kuwait",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "KYRGYZSTAN",
+      "name": "Kyrgyzstan",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "LAOS",
+      "name": "Laos",
+      "entityType": "country",
+      "index": 1.3,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 1.3,
+          "p10": 0.9,
+          "p50": 1.3,
+          "p90": 1.7
+        },
+        "3m": {
+          "index": 2.0,
+          "p10": 1.4,
+          "p50": 2.0,
+          "p90": 2.6
+        },
+        "6m": {
+          "index": 2.7,
+          "p10": 1.9,
+          "p50": 2.7,
+          "p90": 3.5
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "LEBANON",
+      "name": "Lebanon",
+      "entityType": "country",
+      "index": 37.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 37.0,
+          "p10": 25.9,
+          "p50": 37.0,
+          "p90": 48.1
+        },
+        "3m": {
+          "index": 24.3,
+          "p10": 17.0,
+          "p50": 24.3,
+          "p90": 31.6
+        },
+        "6m": {
+          "index": 189.1,
+          "p10": 132.4,
+          "p50": 189.1,
+          "p90": 245.8
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "LESOTHO",
+      "name": "Lesotho",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "LIBERIA",
+      "name": "Liberia",
+      "entityType": "country",
+      "index": 0.4,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.4,
+          "p10": 0.3,
+          "p50": 0.4,
+          "p90": 0.5
+        },
+        "3m": {
+          "index": 0.6,
+          "p10": 0.4,
+          "p50": 0.6,
+          "p90": 0.7
+        },
+        "6m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "LIBYA",
+      "name": "Libya",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 2.8,
+          "p10": 2.0,
+          "p50": 2.8,
+          "p90": 3.7
+        },
+        "6m": {
+          "index": 0.7,
+          "p10": 0.5,
+          "p50": 0.7,
+          "p90": 0.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MADAGASCAR",
+      "name": "Madagascar",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MALAYSIA",
+      "name": "Malaysia",
+      "entityType": "country",
+      "index": 1.1,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 1.1,
+          "p10": 0.7,
+          "p50": 1.1,
+          "p90": 1.4
+        },
+        "3m": {
+          "index": 0.1,
+          "p10": 0.0,
+          "p50": 0.1,
+          "p90": 0.1
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MALI",
+      "name": "Mali",
+      "entityType": "country",
+      "index": 48.4,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 48.4,
+          "p10": 33.8,
+          "p50": 48.4,
+          "p90": 62.9
+        },
+        "3m": {
+          "index": 84.7,
+          "p10": 59.3,
+          "p50": 84.7,
+          "p90": 110.1
+        },
+        "6m": {
+          "index": 44.6,
+          "p10": 31.2,
+          "p50": 44.6,
+          "p90": 57.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MALTA",
+      "name": "Malta",
+      "entityType": "country",
+      "index": 0.3,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.3,
+          "p10": 0.2,
+          "p50": 0.3,
+          "p90": 0.4
+        },
+        "3m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.2
+        },
+        "6m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MAURITANIA",
+      "name": "Mauritania",
+      "entityType": "country",
+      "index": 1.6,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 1.6,
+          "p10": 1.1,
+          "p50": 1.6,
+          "p90": 2.1
+        },
+        "3m": {
+          "index": 0.4,
+          "p10": 0.3,
+          "p50": 0.4,
+          "p90": 0.5
+        },
+        "6m": {
+          "index": 0.7,
+          "p10": 0.5,
+          "p50": 0.7,
+          "p90": 0.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MEXICO",
+      "name": "Mexico",
+      "entityType": "country",
+      "index": 331.6,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 331.6,
+          "p10": 232.1,
+          "p50": 331.6,
+          "p90": 431.1
+        },
+        "3m": {
+          "index": 329.1,
+          "p10": 230.4,
+          "p50": 329.1,
+          "p90": 427.8
+        },
+        "6m": {
+          "index": 299.1,
+          "p10": 209.4,
+          "p50": 299.1,
+          "p90": 388.8
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MOLDOVA",
+      "name": "Moldova",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MOROCCO",
+      "name": "Morocco",
+      "entityType": "country",
+      "index": 3.2,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 3.2,
+          "p10": 2.2,
+          "p50": 3.2,
+          "p90": 4.2
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.1,
+          "p10": 0.0,
+          "p50": 0.1,
+          "p90": 0.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MOZAMBIQUE",
+      "name": "Mozambique",
+      "entityType": "country",
+      "index": 31.1,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 31.1,
+          "p10": 21.8,
+          "p50": 31.1,
+          "p90": 40.5
+        },
+        "3m": {
+          "index": 49.0,
+          "p10": 34.3,
+          "p50": 49.0,
+          "p90": 63.7
+        },
+        "6m": {
+          "index": 31.7,
+          "p10": 22.2,
+          "p50": 31.7,
+          "p90": 41.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MYANMAR",
+      "name": "Myanmar",
+      "entityType": "country",
+      "index": 181.0,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 181.0,
+          "p10": 126.7,
+          "p50": 181.0,
+          "p90": 235.2
+        },
+        "3m": {
+          "index": 184.8,
+          "p10": 129.3,
+          "p50": 184.8,
+          "p90": 240.2
+        },
+        "6m": {
+          "index": 157.6,
+          "p10": 110.3,
+          "p50": 157.6,
+          "p90": 204.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "NAMIBIA",
+      "name": "Namibia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "NEPAL",
+      "name": "Nepal",
+      "entityType": "country",
+      "index": 0.3,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.3,
+          "p10": 0.2,
+          "p50": 0.3,
+          "p90": 0.4
+        },
+        "3m": {
+          "index": 0.5,
+          "p10": 0.4,
+          "p50": 0.5,
+          "p90": 0.7
+        },
+        "6m": {
+          "index": 0.4,
+          "p10": 0.3,
+          "p50": 0.4,
+          "p90": 0.5
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "NETHERLANDS",
+      "name": "Netherlands",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "NICARAGUA",
+      "name": "Nicaragua",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "NIGER",
+      "name": "Niger",
+      "entityType": "country",
+      "index": 132.4,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 132.4,
+          "p10": 92.7,
+          "p50": 132.4,
+          "p90": 172.1
+        },
+        "3m": {
+          "index": 74.1,
+          "p10": 51.9,
+          "p50": 74.1,
+          "p90": 96.3
+        },
+        "6m": {
+          "index": 633.1,
+          "p10": 443.2,
+          "p50": 633.1,
+          "p90": 823.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "NIGERIA",
+      "name": "Nigeria",
+      "entityType": "country",
+      "index": 960.7,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 960.7,
+          "p10": 672.5,
+          "p50": 960.7,
+          "p90": 1248.9
+        },
+        "3m": {
+          "index": 756.2,
+          "p10": 529.3,
+          "p50": 756.2,
+          "p90": 983.1
+        },
+        "6m": {
+          "index": 885.3,
+          "p10": 619.7,
+          "p50": 885.3,
+          "p90": 1150.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "MACEDONIA",
+      "name": "Macedonia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "PAKISTAN",
+      "name": "Pakistan",
+      "entityType": "country",
+      "index": 198.7,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 198.7,
+          "p10": 139.1,
+          "p50": 198.7,
+          "p90": 258.3
+        },
+        "3m": {
+          "index": 255.1,
+          "p10": 178.6,
+          "p50": 255.1,
+          "p90": 331.6
+        },
+        "6m": {
+          "index": 220.8,
+          "p10": 154.6,
+          "p50": 220.8,
+          "p90": 287.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "PANAMA",
+      "name": "Panama",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "PAPUA NEW GUINEA",
+      "name": "Papua New Guinea",
+      "entityType": "country",
+      "index": 39.2,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 39.2,
+          "p10": 27.4,
+          "p50": 39.2,
+          "p90": 50.9
+        },
+        "3m": {
+          "index": 41.0,
+          "p10": 28.7,
+          "p50": 41.0,
+          "p90": 53.3
+        },
+        "6m": {
+          "index": 64.7,
+          "p10": 45.3,
+          "p50": 64.7,
+          "p90": 84.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "PARAGUAY",
+      "name": "Paraguay",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "PERU",
+      "name": "Peru",
+      "entityType": "country",
+      "index": 0.2,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.2
+        },
+        "3m": {
+          "index": 1.0,
+          "p10": 0.7,
+          "p50": 1.0,
+          "p90": 1.3
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "PHILIPPINES",
+      "name": "Philippines",
+      "entityType": "country",
+      "index": 12.6,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 12.6,
+          "p10": 8.8,
+          "p50": 12.6,
+          "p90": 16.4
+        },
+        "3m": {
+          "index": 9.3,
+          "p10": 6.5,
+          "p50": 9.3,
+          "p90": 12.1
+        },
+        "6m": {
+          "index": 14.4,
+          "p10": 10.1,
+          "p50": 14.4,
+          "p90": 18.8
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "POLAND",
+      "name": "Poland",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "QATAR",
+      "name": "Qatar",
+      "entityType": "country",
+      "index": 4.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 4.0,
+          "p10": 2.8,
+          "p50": 4.0,
+          "p90": 5.2
+        },
+        "3m": {
+          "index": 0.6,
+          "p10": 0.5,
+          "p50": 0.6,
+          "p90": 0.8
+        },
+        "6m": {
+          "index": 1.5,
+          "p10": 1.0,
+          "p50": 1.5,
+          "p90": 1.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ROMANIA",
+      "name": "Romania",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "RUSSIA",
+      "name": "Russia",
+      "entityType": "country",
+      "index": 186.5,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 186.5,
+          "p10": 130.6,
+          "p50": 186.5,
+          "p90": 242.5
+        },
+        "3m": {
+          "index": 342.8,
+          "p10": 239.9,
+          "p50": 342.8,
+          "p90": 445.6
+        },
+        "6m": {
+          "index": 112.0,
+          "p10": 78.4,
+          "p50": 112.0,
+          "p90": 145.6
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "RWANDA",
+      "name": "Rwanda",
+      "entityType": "country",
+      "index": 3.8,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 3.8,
+          "p10": 2.6,
+          "p50": 3.8,
+          "p90": 4.9
+        },
+        "3m": {
+          "index": 1.5,
+          "p10": 1.1,
+          "p50": 1.5,
+          "p90": 2.0
+        },
+        "6m": {
+          "index": 0.4,
+          "p10": 0.3,
+          "p50": 0.4,
+          "p90": 0.5
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SAUDI ARABIA",
+      "name": "Saudi Arabia",
+      "entityType": "country",
+      "index": 0.3,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.3,
+          "p10": 0.2,
+          "p50": 0.3,
+          "p90": 0.3
+        },
+        "3m": {
+          "index": 0.7,
+          "p10": 0.5,
+          "p50": 0.7,
+          "p90": 0.9
+        },
+        "6m": {
+          "index": 0.1,
+          "p10": 0.1,
+          "p50": 0.1,
+          "p90": 0.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SENEGAL",
+      "name": "Senegal",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SERBIA",
+      "name": "Serbia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SIERRA LEONE",
+      "name": "Sierra Leone",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SOLOMON ISLANDS",
+      "name": "Solomon Islands",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SOMALIA",
+      "name": "Somalia",
+      "entityType": "country",
+      "index": 766.1,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 766.1,
+          "p10": 536.3,
+          "p50": 766.1,
+          "p90": 995.9
+        },
+        "3m": {
+          "index": 431.2,
+          "p10": 301.8,
+          "p50": 431.2,
+          "p90": 560.5
+        },
+        "6m": {
+          "index": 494.3,
+          "p10": 346.0,
+          "p50": 494.3,
+          "p90": 642.6
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SOUTH AFRICA",
+      "name": "South Africa",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 1.6,
+          "p10": 1.2,
+          "p50": 1.6,
+          "p90": 2.1
+        },
+        "6m": {
+          "index": 35.0,
+          "p10": 24.5,
+          "p50": 35.0,
+          "p90": 45.5
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "S. SUDAN",
+      "name": "S. Sudan",
+      "entityType": "country",
+      "index": 56.9,
+      "band": "medium",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 56.9,
+          "p10": 39.9,
+          "p50": 56.9,
+          "p90": 74.0
+        },
+        "3m": {
+          "index": 57.8,
+          "p10": 40.4,
+          "p50": 57.8,
+          "p90": 75.1
+        },
+        "6m": {
+          "index": 32.5,
+          "p10": 22.8,
+          "p50": 32.5,
+          "p90": 42.3
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SPAIN",
+      "name": "Spain",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SRI LANKA",
+      "name": "Sri Lanka",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SUDAN",
+      "name": "Sudan",
+      "entityType": "country",
+      "index": 840.4,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 840.4,
+          "p10": 588.3,
+          "p50": 840.4,
+          "p90": 1092.5
+        },
+        "3m": {
+          "index": 1018.0,
+          "p10": 712.6,
+          "p50": 1018.0,
+          "p90": 1323.5
+        },
+        "6m": {
+          "index": 1359.7,
+          "p10": 951.8,
+          "p50": 1359.7,
+          "p90": 1767.6
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SWEDEN",
+      "name": "Sweden",
+      "entityType": "country",
+      "index": 0.6,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.6,
+          "p10": 0.5,
+          "p50": 0.6,
+          "p90": 0.8
+        },
+        "3m": {
+          "index": 0.3,
+          "p10": 0.2,
+          "p50": 0.3,
+          "p90": 0.4
+        },
+        "6m": {
+          "index": 0.9,
+          "p10": 0.6,
+          "p50": 0.9,
+          "p90": 1.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "SYRIA",
+      "name": "Syria",
+      "entityType": "country",
+      "index": 5305.4,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 5305.4,
+          "p10": 3713.8,
+          "p50": 5305.4,
+          "p90": 6897.0
+        },
+        "3m": {
+          "index": 103.1,
+          "p10": 72.2,
+          "p50": 103.1,
+          "p90": 134.1
+        },
+        "6m": {
+          "index": 172.2,
+          "p10": 120.5,
+          "p50": 172.2,
+          "p90": 223.8
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "TAJIKISTAN",
+      "name": "Tajikistan",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "TANZANIA",
+      "name": "Tanzania",
+      "entityType": "country",
+      "index": 0.1,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.1,
+          "p10": 0.1,
+          "p50": 0.1,
+          "p90": 0.1
+        },
+        "3m": {
+          "index": 0.5,
+          "p10": 0.3,
+          "p50": 0.5,
+          "p90": 0.6
+        },
+        "6m": {
+          "index": 0.2,
+          "p10": 0.1,
+          "p50": 0.2,
+          "p90": 0.2
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "THAILAND",
+      "name": "Thailand",
+      "entityType": "country",
+      "index": 5.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 5.0,
+          "p10": 3.5,
+          "p50": 5.0,
+          "p90": 6.5
+        },
+        "3m": {
+          "index": 2.0,
+          "p10": 1.4,
+          "p50": 2.0,
+          "p90": 2.6
+        },
+        "6m": {
+          "index": 1.9,
+          "p10": 1.3,
+          "p50": 1.9,
+          "p90": 2.5
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "TOGO",
+      "name": "Togo",
+      "entityType": "country",
+      "index": 40.6,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 40.6,
+          "p10": 28.4,
+          "p50": 40.6,
+          "p90": 52.8
+        },
+        "3m": {
+          "index": 2.5,
+          "p10": 1.7,
+          "p50": 2.5,
+          "p90": 3.2
+        },
+        "6m": {
+          "index": 1.0,
+          "p10": 0.7,
+          "p50": 1.0,
+          "p90": 1.3
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "TRINIDAD AND TOBAGO",
+      "name": "Trinidad and Tobago",
+      "entityType": "country",
+      "index": 16.7,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 16.7,
+          "p10": 11.7,
+          "p50": 16.7,
+          "p90": 21.7
+        },
+        "3m": {
+          "index": 9.4,
+          "p10": 6.6,
+          "p50": 9.4,
+          "p90": 12.2
+        },
+        "6m": {
+          "index": 3.7,
+          "p10": 2.6,
+          "p50": 3.7,
+          "p90": 4.8
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "TUNISIA",
+      "name": "Tunisia",
+      "entityType": "country",
+      "index": 3.5,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 3.5,
+          "p10": 2.5,
+          "p50": 3.5,
+          "p90": 4.6
+        },
+        "3m": {
+          "index": 2.9,
+          "p10": 2.0,
+          "p50": 2.9,
+          "p90": 3.7
+        },
+        "6m": {
+          "index": 9.0,
+          "p10": 6.3,
+          "p50": 9.0,
+          "p90": 11.7
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "TURKEY",
+      "name": "Turkey",
+      "entityType": "country",
+      "index": 0.5,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.5,
+          "p10": 0.4,
+          "p50": 0.5,
+          "p90": 0.7
+        },
+        "3m": {
+          "index": 0.8,
+          "p10": 0.6,
+          "p50": 0.8,
+          "p90": 1.1
+        },
+        "6m": {
+          "index": 0.6,
+          "p10": 0.4,
+          "p50": 0.6,
+          "p90": 0.8
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "UGANDA",
+      "name": "Uganda",
+      "entityType": "country",
+      "index": 2.5,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 2.5,
+          "p10": 1.7,
+          "p50": 2.5,
+          "p90": 3.2
+        },
+        "3m": {
+          "index": 15.2,
+          "p10": 10.6,
+          "p50": 15.2,
+          "p90": 19.7
+        },
+        "6m": {
+          "index": 33.0,
+          "p10": 23.1,
+          "p50": 33.0,
+          "p90": 42.9
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "UKRAINE",
+      "name": "Ukraine",
+      "entityType": "country",
+      "index": 6015.3,
+      "band": "high",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 6015.3,
+          "p10": 4210.7,
+          "p50": 6015.3,
+          "p90": 7819.9
+        },
+        "3m": {
+          "index": 9588.0,
+          "p10": 6711.6,
+          "p50": 9588.0,
+          "p90": 12464.5
+        },
+        "6m": {
+          "index": 9327.7,
+          "p10": 6529.4,
+          "p50": 9327.7,
+          "p90": 12126.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "UNITED ARAB EMIRATES",
+      "name": "United Arab Emirates",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "UNITED KINGDOM",
+      "name": "United Kingdom",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "UNITED STATES OF AMERICA",
+      "name": "United States of America",
+      "entityType": "country",
+      "index": 2.4,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 2.4,
+          "p10": 1.7,
+          "p50": 2.4,
+          "p90": 3.1
+        },
+        "3m": {
+          "index": 5.3,
+          "p10": 3.7,
+          "p50": 5.3,
+          "p90": 6.9
+        },
+        "6m": {
+          "index": 1.8,
+          "p10": 1.3,
+          "p50": 1.8,
+          "p90": 2.4
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "UZBEKISTAN",
+      "name": "Uzbekistan",
+      "entityType": "country",
+      "index": 0.8,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.8,
+          "p10": 0.5,
+          "p50": 0.8,
+          "p90": 1.0
+        },
+        "3m": {
+          "index": 0.3,
+          "p10": 0.2,
+          "p50": 0.3,
+          "p90": 0.4
+        },
+        "6m": {
+          "index": 0.1,
+          "p10": 0.1,
+          "p50": 0.1,
+          "p90": 0.1
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "VENEZUELA",
+      "name": "Venezuela",
+      "entityType": "country",
+      "index": 2.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 2.0,
+          "p10": 1.4,
+          "p50": 2.0,
+          "p90": 2.6
+        },
+        "3m": {
+          "index": 4.7,
+          "p10": 3.3,
+          "p50": 4.7,
+          "p90": 6.1
+        },
+        "6m": {
+          "index": 2.3,
+          "p10": 1.6,
+          "p50": 2.3,
+          "p90": 3.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "YEMEN",
+      "name": "Yemen",
+      "entityType": "country",
+      "index": 48.3,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 48.3,
+          "p10": 33.8,
+          "p50": 48.3,
+          "p90": 62.8
+        },
+        "3m": {
+          "index": 224.8,
+          "p10": 157.3,
+          "p50": 224.8,
+          "p90": 292.2
+        },
+        "6m": {
+          "index": 68.1,
+          "p10": 47.7,
+          "p50": 68.1,
+          "p90": 88.6
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ZAMBIA",
+      "name": "Zambia",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    },
+    {
+      "id": "ZIMBABWE",
+      "name": "Zimbabwe",
+      "entityType": "country",
+      "index": 0.0,
+      "band": "low",
+      "confidence": 0.75,
+      "deltaMoM": 0,
+      "deltaYoY": 0,
+      "horizons": {
+        "1m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "3m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "6m": {
+          "index": 0.0,
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      },
+      "drivers": []
+    }
+  ]
+}
