@@ -620,6 +620,7 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
 #explore .tr-p .tt,#explore .tr-p .ty{display:block}
 #explore #ex-tri.on{display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,2.4fr) minmax(200px,1fr);gap:22px;align-items:start;width:min(1480px,calc(100vw - 48px));margin-left:calc(50% - min(740px,50vw - 24px))}
 #explore .trc{position:relative;min-width:0}
+#explore #ex-tri .tp{transition:opacity .25s}#explore #ex-tri.nosides .tp{visibility:hidden;opacity:0}
 #explore .tp{position:sticky;top:76px;max-height:calc(100vh - 170px);overflow:auto;padding-right:6px;scrollbar-width:thin}
 #explore .tp h3{font:500 12px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;position:sticky;top:0;background:#fff;padding:2px 0 6px;z-index:3}
 #explore .tp h3 span{color:var(--ink)}
@@ -682,7 +683,7 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
 #explore .nb{position:relative;font:inherit;text-align:center;background:#fff;border:2px solid var(--k);border-radius:10px;padding:10px 4px 8px;cursor:pointer;color:var(--ink)}
 #explore .nb:before{content:"";position:absolute;left:50%;top:-12px;height:10px;border-left:2px solid #cfd4db}
 #explore .nb b{display:block;font:700 26px/1 var(--head,var(--body));color:var(--k)}
-#explore .nb span{display:block;font:700 13px var(--body);margin-top:4px}
+#explore .nb span{display:block;font:700 15px var(--body);padding:8px 0}
 #explore .nb em{display:block;font:400 10.5px/1.25 var(--body);font-style:normal;color:var(--muted);margin-top:2px}
 #explore .nb.on{background:var(--k);color:#fff}#explore .nb.on b,#explore .nb.on em{color:#fff}
 #explore .nbr+.ng{margin-top:22px;padding-top:12px;border-top:2px solid var(--k)}
@@ -819,7 +820,7 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
     [].forEach.call(bar.querySelectorAll('[data-m]'),function(x){x.classList.toggle('on',x.dataset.m===m)});
     var eb=R.querySelectorAll('.exnav button[data-v=num],.exnav button[data-v=tri]');[].forEach.call(eb,function(x){x.classList.toggle('on',(m==='num')===(x.dataset.v==='num'))});
     bar.querySelector('.mxax').hidden=!MX.on;$('ex-tri-c').hidden=MX.on||NM.on;$('ex-mx').hidden=!MX.on;$('ex-num').hidden=!NM.on;
-    if(!NM.on)setSide('pubs');
+    if(!NM.on){setSide('pubs');$('ex-tri').classList.remove('nosides')}
     if(NM.on)drawNum();else if(MX.on)drawMx();else lineTree();hl()}
   function drawNum(){
     var P=(window.PUBS||[]).filter(function(p){return !p.tool}),Q=[],seen=[];
@@ -836,30 +837,31 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
      {n:'Publications',num:P.length,sub:'published papers',side:'pubs',col:'#B91C1C',tiles:[
        [P.length,'published papers',J.length+' journal articles, '+C.length+' conference papers',P],
        [Q.length,'manuscripts in preparation','provisional status',Q],
-       [Object.keys(jv).length,'journals','one or more PaCE papers each',J],
-       [Object.keys(au).length,'authors','at least, from the published papers\u2019 author lists',null]]},
+       [Object.keys(jv).length,'journals','one or more PaCE papers each',J],]},
      {n:'Code',num:xk('code').length+xk('pkg').length,sub:'repositories and packages',side:'code',col:'#0369a1',tiles:[
-       [xk('code').length,'public code repositories','replication material and live forecasts, on GitHub',xk('code')],
+       [xk('code').length,'code repositories','replication material, on GitHub',xk('code')],
        [xk('pkg').length,'software packages','dsc and PanelDiD',xk('pkg')]]},
      {n:'Forecasts',num:window.nReleases,sub:'monthly releases',side:'code',col:'#3347C2',tiles:[
-       [window.nReleases,'monthly forecast releases','live on forecastlab.org since December 2023',xk('web')]]},
+       [window.nReleases,'monthly forecast releases','live on forecastlab.org since December 2023',xk('web')],
+       [xk('live').length,'live-forecast repositories','maps and displacement forecasts',xk('live')]]},
      {n:'Data',num:xk('data').length,sub:'datasets',side:'code',col:'#7c3aed',tiles:[
-       [xk('data').length,'datasets','Hermes, conflict series, survey experiments',xk('data')],
-       ['635,528','diplomatic documents (Hermes)','44 national series, 1871–1945; from working drafts',XI.filter(function(x){return x.h})]]},
+       ['635,528','documents in Hermes','diplomatic cables from 44 national series, 1871\u20131945',[xk('data')[0]]],
+       ['Surveys','survey experiments','how people read cooperation and forecasts',[xk('data')[1]]]]},
      {n:'Outreach',num:window.nTalks,sub:'presentations',side:'talks',col:'#0f766e',tiles:[
        [window.nTalks,'presentations','conferences and institutions, 2022–2026',window.TK||[]],
-       [(window.WS||[]).length,'workshops and seminars','held in the project',window.WS||[],'#b45309']]},
+       [(window.WS||[]).length,'workshops and seminars','held in the project',window.WS||[],'#b45309'],
+       ['1','podcast panel','Protecting Wealth in an Uncertain World, TMIT LIVE at Trinity, 2026',podc(),'#0e7490']]},
      {n:'People',num:(window.TEAM||[]).length,sub:'team members',side:'people',col:G,tiles:[
-       [(window.TEAM||[]).length,'people','on the team since 2022',window.TEAM||[]]]}];
-    if(NM.br==null)NM.br=0;
+       [(window.TEAM||[]).length,'people','on the team since 2022',window.TEAM||[]],
+       [Object.keys(au).length,'authors','co-authors on the published papers',null]]}];
     var h='<div class="nroot"><img src="img/pace-logo-big.png" alt="PaCE" width="260"></div><div class="nbr">';
-    B.forEach(function(b,i){h+='<button type="button" class="nb'+(NM.br===i?' on':'')+'" data-b="'+i+'" style="--k:'+b.col+'"><b>'+b.num+'</b><span>'+b.n+'</span><em>'+b.sub+'</em></button>'});
+    B.forEach(function(b,i){h+='<button type="button" class="nb'+(NM.br===i?' on':'')+'" data-b="'+i+'" style="--k:'+b.col+'"><span>'+b.n+'</span></button>'});
     h+='</div>';
     var cur=B[NM.br];
     if(cur){h+='<div class="ng" style="--k:'+cur.col+'">';cur.tiles.forEach(function(t,i){var k=NM.br+'_'+i;t.k=k;
       h+='<'+(t[3]?'button type="button"':'div')+' class="nt'+(t[3]?' ck':'')+(NM.sel&&NM.sel.k===k?' on':'')+'" data-k="'+k+'" style="--k:'+(t[4]||cur.col)+'"><b>'+t[0]+'</b><span>'+t[1]+'</span><em>'+t[2]+'</em></'+(t[3]?'button':'div')+'>'});
       h+='</div>'}
-    var N=$('ex-num');N.innerHTML=h;
+    var N=$('ex-num');N.innerHTML=h;$('ex-tri').classList.toggle('nosides',NM.br==null);
     [].forEach.call(N.querySelectorAll('.nb'),function(x){x.onclick=function(){var i=+x.dataset.b;NM.br=(NM.br===i)?null:i;NM.sel=null;setSide(NM.br==null?'pubs':B[NM.br].side);drawNum();hl()}});
     [].forEach.call(N.querySelectorAll('.nt.ck'),function(x){x.onclick=function(){var t=null;cur.tiles.forEach(function(u){if(u.k===x.dataset.k)t=u});
       var same=NM.sel&&NM.sel.k===t.k;NM.sel=same?null:{k:t.k,items:t[3]};
@@ -871,13 +873,13 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
       if(b.dataset.m){setMode(b.dataset.m)}
       else if(b.dataset.rw){MX.rows=b.dataset.rw;MX.axis='year';MX.sel=null;mxBar();drawMx();hl()}
       else if(b.dataset.ax){MX.axis=b.dataset.ax;MX.sel=null;mxBar();drawMx();hl()}}}
+  function podc(){if(window.POD)return window.POD;window.POD=[{_i:'o0',t:'Protecting Wealth in an Uncertain World | TMIT LIVE at Trinity (Part 1)',u:'https://podcasts.apple.com/gb/podcast/protecting-wealth-in-an-uncertain-world-tmit-live-at/id1876953002?i=1000804023513',s:'Panel moderated by Ivan Yates, with Thomas Chadefaux \u00b7 The MOST Important Thing (podcast), recorded 4 November 2026'}];return window.POD}
   function xitems(){if(window.XI)return window.XI;var X=[];
     X.push({k:'pkg',b:'PKG',t:'dsc: dynamic synthetic control',u:'https://github.com/conflictlab/dsc',s:'R package, with Jian Cao (Political Analysis 2025)'});
     X.push({k:'pkg',b:'PKG',t:'PanelDiD: difference-in-differences for dynamic treatment effects',s:'with Yohan Park'});
-    (window.REPOS||[]).forEach(function(r){if(r[0]==='dsc')return;X.push({k:'code',b:'CODE',t:r[0],u:r[1],s:'GitHub repository'})});
+    (window.REPOS||[]).forEach(function(r){if(r[0]==='dsc')return;var lv=/^(Live_|Pace-map)/.test(r[0]);X.push({k:lv?'live':'code',b:'CODE',t:r[0],u:r[1],s:lv?'GitHub repository, live forecasts':'GitHub repository'})});
     X.push({k:'web',b:'WEB',t:'forecastlab.org: monthly conflict forecasts',u:'https://forecastlab.org/forecasts/',s:(window.nReleases||'')+' monthly releases since December 2023'});
     X.push({k:'data',b:'DATA',t:'Hermes: diplomatic documents, 1871\u20131945',s:'635,528 documents from 44 national series; data paper in preparation',h:1});
-    X.push({k:'data',b:'DATA',t:'Global country and grid-level conflict series',s:'built from UCDP data and refreshed monthly; input to the forecasts'});
     X.push({k:'data',b:'DATA',t:'Survey-experiment data on cooperation and forecasts',s:'how people read trajectories of cooperation and of forecasts'});
     X.forEach(function(x,i){x._i='x'+i;x._cs=['#64748b']});window.XI=X;return X}
   var SM='pubs';
@@ -892,10 +894,10 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
     if(m==='code'){var XI=xitems();
       function xr(x){return '<div class="pl" data-i="'+x._i+'" style="--k:#64748b"><span class="py">'+x.b+'</span>'+(x.u?'<a href="'+x.u+'" rel="noopener">'+e(x.t)+'</a>':'<span class="tt">'+e(x.t)+'</span>')+'<small>'+e(x.s)+'</small></div>'}
       L=hd('Software packages')+XI.filter(function(x){return x.k==='pkg'}).map(xr).join('')+'<div class="pl-h">Code repositories</div>'+XI.filter(function(x){return x.k==='code'}).map(xr).join('');
-      Rr=hd('Forecast website')+XI.filter(function(x){return x.k==='web'}).map(xr).join('')+'<div class="pl-h">Datasets</div>'+XI.filter(function(x){return x.k==='data'}).map(xr).join('')}
+      Rr=hd('Forecasts')+XI.filter(function(x){return x.k==='web'||x.k==='live'}).map(xr).join('')+'<div class="pl-h">Datasets</div>'+XI.filter(function(x){return x.k==='data'}).map(xr).join('')}
     else if(m==='talks'){
       L=hd('Presentations ('+TK.length+')')+TK.map(function(x){return row(x,x.date,x.title,x.speaker+' \u00b7 '+x.venue,'#0f766e')}).join('');
-      Rr=hd('Workshops and seminars hosted ('+W.length+')')+W.map(function(x){return row(x,x[0],x[1],x[2],'#b45309')}).join('')}
+      Rr=hd('Workshops and seminars hosted ('+W.length+')')+W.map(function(x){return row(x,x[0],x[1],x[2],'#b45309')}).join('')+'<div class="pl-h">Public outreach</div>'+podc().map(function(x){return '<div class="pl" data-i="'+x._i+'" style="--k:#0e7490"><span class="py">2026</span><a href="'+x.u+'" rel="noopener">'+e(x.t)+'</a><small>'+e(x.s)+'</small></div>'}).join('')}
     else{var h=Math.ceil(TM.length/2);
       L=hd('The team ('+TM.length+')')+TM.slice(0,h).map(function(x){return row(x,'',x.n,x.r+' \u2013 '+x.b,'#64748b')}).join('');
       Rr=hd('The team, continued')+TM.slice(h).map(function(x){return row(x,'',x.n,x.r+' \u2013 '+x.b,'#64748b')}).join('')}
