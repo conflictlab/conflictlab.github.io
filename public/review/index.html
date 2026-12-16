@@ -852,7 +852,7 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
      {n:'People',num:(window.TEAM||[]).length,sub:'team members',side:'people',col:G,tiles:[
        [(window.TEAM||[]).length,'people','on the team since 2022',window.TEAM||[]]]}];
     if(NM.br==null)NM.br=0;
-    var h='<div class="nroot"><img src="img/pace-logo-big.png" alt="PaCE" width="150"></div><div class="nbr">';
+    var h='<div class="nroot"><img src="img/pace-logo-big.png" alt="PaCE" width="260"></div><div class="nbr">';
     B.forEach(function(b,i){h+='<button type="button" class="nb'+(NM.br===i?' on':'')+'" data-b="'+i+'" style="--k:'+b.col+'"><b>'+b.num+'</b><span>'+b.n+'</span><em>'+b.sub+'</em></button>'});
     h+='</div>';
     var cur=B[NM.br];
@@ -873,7 +873,7 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
       else if(b.dataset.ax){MX.axis=b.dataset.ax;MX.sel=null;mxBar();drawMx();hl()}}}
   function xitems(){if(window.XI)return window.XI;var X=[];
     X.push({k:'pkg',b:'PKG',t:'dsc: dynamic synthetic control',u:'https://github.com/conflictlab/dsc',s:'R package, with Jian Cao (Political Analysis 2025)'});
-    X.push({k:'pkg',b:'PKG',t:'PanelDiD: difference-in-differences for dynamic treatment effects',s:'with Yohan Park; no public repository found yet'});
+    X.push({k:'pkg',b:'PKG',t:'PanelDiD: difference-in-differences for dynamic treatment effects',s:'with Yohan Park'});
     (window.REPOS||[]).forEach(function(r){if(r[0]==='dsc')return;X.push({k:'code',b:'CODE',t:r[0],u:r[1],s:'GitHub repository'})});
     X.push({k:'web',b:'WEB',t:'forecastlab.org: monthly conflict forecasts',u:'https://forecastlab.org/forecasts/',s:(window.nReleases||'')+' monthly releases since December 2023'});
     X.push({k:'data',b:'DATA',t:'Hermes: diplomatic documents, 1871\u20131945',s:'635,528 documents from 44 national series; data paper in preparation',h:1});
