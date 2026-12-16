@@ -35,6 +35,7 @@ export default function About() {
             <Link href="/about/team" className="btn-secondary inline-flex items-center justify-center">Team</Link>
             <Link href="/contact" className="btn-secondary inline-flex items-center justify-center">Contact</Link>
             <Link href="/faq" className="btn-secondary inline-flex items-center justify-center">FAQ</Link>
+            <a href="/review/" className="btn-secondary inline-flex items-center justify-center">PaCE in review, 2022–2026</a>
           </div>
         </div>
       </section>

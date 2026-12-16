@@ -27,9 +27,6 @@ export default function Footer() {
           {/* Middle: Copyright */}
           <div className="text-[11px] text-gray-400 justify-self-start md:justify-self-center">
             <p>&copy; {new Date().getFullYear()} PaCE. All rights reserved.</p>
-            <p className="mt-0.5">
-              <a href="/review/" className="hover:text-pace-red-light transition-colors">PaCE in review, 2022–2026</a>
-            </p>
           </div>
 
           {/* Right: Contact */}
