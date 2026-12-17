@@ -850,7 +850,7 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
      {n:'Outreach',num:window.nTalks,sub:'presentations',side:'talks',col:'#0f766e',tiles:[
        [window.nTalks,'presentations','conferences and institutions, 2022–2026',window.TK||[]],
        [(window.WS||[]).length,'workshops and seminars','held in the project',window.WS||[],'#b45309'],
-       ['1','podcast panel','Protecting Wealth in an Uncertain World, TMIT LIVE at Trinity, 2026',podc(),'#0e7490']]},
+       ['2','public panels','a podcast panel and the Public Autumn Series lecture, 2026',podc(),'#0e7490']]},
      {n:'People',num:(window.TEAM||[]).length,sub:'team members',side:'people',col:G,tiles:[
        [(window.TEAM||[]).length,'people','on the team since 2022',window.TEAM||[]],
        [Object.keys(au).length,'authors','co-authors on the published papers',null]]}];
@@ -873,7 +873,7 @@ body{font-size:17px;line-height:1.55}#explore .chip{border-radius:0}#explore .sp
       if(b.dataset.m){setMode(b.dataset.m)}
       else if(b.dataset.rw){MX.rows=b.dataset.rw;MX.axis='year';MX.sel=null;mxBar();drawMx();hl()}
       else if(b.dataset.ax){MX.axis=b.dataset.ax;MX.sel=null;mxBar();drawMx();hl()}}}
-  function podc(){if(window.POD)return window.POD;window.POD=[{_i:'o0',t:'Protecting Wealth in an Uncertain World | TMIT LIVE at Trinity (Part 1)',u:'https://podcasts.apple.com/gb/podcast/protecting-wealth-in-an-uncertain-world-tmit-live-at/id1876953002?i=1000804023513',s:'Panel moderated by Ivan Yates, with Thomas Chadefaux \u00b7 The MOST Important Thing (podcast), recorded 4 November 2026'}];return window.POD}
+  function podc(){if(window.POD)return window.POD;window.POD=[{_i:'o0',t:'Protecting Wealth in an Uncertain World | TMIT LIVE at Trinity (Part 1)',u:'https://podcasts.apple.com/gb/podcast/protecting-wealth-in-an-uncertain-world-tmit-live-at/id1876953002?i=1000804023513',s:'Panel moderated by Ivan Yates, with Thomas Chadefaux \u00b7 The MOST Important Thing (podcast), recorded 4 November 2026'},{_i:'o1',t:"Europe's Hard Choices at the Autumn Series",u:'https://www.tcd.ie/political-science/news-and-events/department-news/2026/europes-hard-choices-at-the-autumn-series/',s:'With Jesse Dillon Savage, chaired by Constantine Boussalis \u00b7 Public Autumn Series, Europe: Values and Choices, Synge Theatre, 8 October 2026'}];return window.POD}
   function xitems(){if(window.XI)return window.XI;var X=[];
     X.push({k:'pkg',b:'PKG',t:'dsc: dynamic synthetic control',u:'https://github.com/conflictlab/dsc',s:'R package, with Jian Cao (Political Analysis 2025)'});
     X.push({k:'pkg',b:'PKG',t:'PanelDiD: difference-in-differences for dynamic treatment effects',s:'with Yohan Park'});
