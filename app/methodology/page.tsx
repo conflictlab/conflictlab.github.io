@@ -34,7 +34,7 @@ export default function MethodologyPage() {
             <section id="overview">
               <h2 className="text-2xl font-light text-gray-900 mb-2">Overview</h2>
               <p>
-                We forecast conflict fatalities at 1–6 month horizons using shape‑based analog forecasting: we identify historical
+                We forecast conflict fatalities at horizons of up to 12 months using shape‑based analog forecasting: we identify historical
                 trajectories that resemble the present (via dynamic time warping, DTW), propagate them forward to retrieve their
                 realized futures, and average those futures to produce point forecasts with calibrated uncertainty. The same design
                 extends to subnational PRIO‑GRID (0.5°) for diffusion and hotspots.
@@ -58,7 +58,7 @@ export default function MethodologyPage() {
               <p className="mb-3">
                 Given a recent window of outcomes for a country or grid cell, we measure similarity to all historical windows using
                 dynamic time warping (DTW), which aligns sequences that evolve at different speeds. We then select the K nearest
-                analog windows and follow each one forward in time to obtain its realized outcomes at horizons h = 1…6 months.
+                analog windows and follow each one forward in time to obtain its realized outcomes at horizons h = 1…12 months.
                 These horizon‑specific sets of analog outcomes constitute an empirical predictive distribution from which we derive
                 point forecasts (centroids) and uncertainty summaries (medians, 50/80/95% intervals, exceedance risks).
               </p>
@@ -70,7 +70,7 @@ export default function MethodologyPage() {
               <ol className="list-decimal pl-5 space-y-1">
                 <li>Window the recent trajectory (normalize as appropriate).</li>
                 <li>Measure similarity with DTW; select the K nearest historical windows.</li>
-                <li>Propagate each matched window forward to collect outcomes for horizons h = 1..6 months.</li>
+                <li>Propagate each matched window forward to collect outcomes for horizons h = 1..12 months.</li>
                 <li>Aggregate across matched futures (centroid) for the point forecast.</li>
                 <li>Use the set of matched futures as an empirical distribution for uncertainty.</li>
               </ol>
@@ -272,7 +272,7 @@ export default function MethodologyPage() {
                 <div>
                   <h4 className="text-lg font-medium text-gray-900">What horizons do you support?</h4>
                   <p className="text-gray-700 mt-2">
-                    Commonly 1–6 months, but the same design extends to weekly or quarterly horizons. We choose horizons based on
+                    Up to 12 months in the monthly releases, but the same design extends to weekly or quarterly horizons. We choose horizons based on
                     stakeholder needs and data refresh cycles.
                   </p>
                 </div>

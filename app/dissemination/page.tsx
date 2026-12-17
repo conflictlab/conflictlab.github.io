@@ -158,6 +158,13 @@ export default function DisseminationPage() {
               <h3 className="text-2xl font-light text-gray-900 mb-6">2026</h3>
               <div className="space-y-6">
                 <div className="border-l-2 border-clairient-blue pl-4">
+                  <p className="text-sm text-gray-600 mb-1">November 2026</p>
+                  <p className="text-gray-900 font-light mb-1">Thomas Chadefaux</p>
+                  <p className="text-gray-900 mb-1"><span className="font-light"><a href="https://podcasts.apple.com/gb/podcast/protecting-wealth-in-an-uncertain-world-tmit-live-at/id1876953002?i=1000804023513" target="_blank" rel="noopener noreferrer" className="text-link">Protecting Wealth in an Uncertain World | TMIT LIVE at Trinity (Part 1)</a></span></p>
+                  <p className="text-gray-600 text-sm">Panel moderated by Ivan Yates, The MOST Important Thing (podcast), Trinity College Dublin</p>
+                </div>
+
+                <div className="border-l-2 border-clairient-blue pl-4">
                   <p className="text-sm text-gray-600 mb-1">May 2026</p>
                   <p className="text-gray-900 font-light mb-1">Yohan Park</p>
                   <p className="text-gray-900 mb-1"><span className="font-light">A Doubly Robust Difference-in-Differences Estimator for Causal Inference with Time-Series Cross-Sectional Data</span></p>

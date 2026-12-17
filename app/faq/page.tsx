@@ -80,7 +80,7 @@ export default function FAQPage() {
 
             <div>
               <h2 className="text-xl font-medium text-gray-900">What horizons do you support?</h2>
-              <p className="text-gray-700 mt-2">Typically 1–6 months; weekly or quarterly on request.</p>
+              <p className="text-gray-700 mt-2">Up to 12 months ahead in the monthly releases (6- and 12-month files); weekly or quarterly on request.</p>
             </div>
 
             <div>
