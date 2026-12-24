@@ -1,6 +1,6 @@
 {
   "Afghanistan": {
-    "min": 9,
+    "min": 8,
     "max": 260
   },
   "Albania": {
@@ -17,7 +17,7 @@
   },
   "Argentina": {
     "min": 0,
-    "max": 9
+    "max": 0.000001
   },
   "Armenia": {
     "min": 0,
@@ -84,7 +84,7 @@
     "max": 0.000001
   },
   "Cameroon": {
-    "min": 31,
+    "min": 25,
     "max": 71
   },
   "Canada": {
@@ -93,7 +93,7 @@
   },
   "Central African Rep.": {
     "min": 6,
-    "max": 34
+    "max": 32
   },
   "Chad": {
     "min": 2,
@@ -105,7 +105,7 @@
   },
   "Colombia": {
     "min": 86,
-    "max": 352
+    "max": 315
   },
   "Comoros": {
     "min": 0,
@@ -121,7 +121,7 @@
   },
   "Djibouti": {
     "min": 0,
-    "max": 10
+    "max": 4
   },
   "Dem. Rep. Congo": {
     "min": 88,
@@ -141,7 +141,7 @@
   },
   "Eritrea": {
     "min": 0,
-    "max": 0.000001
+    "max": 6
   },
   "Ethiopia": {
     "min": 187,
@@ -184,8 +184,8 @@
     "max": 0.000001
   },
   "Haiti": {
-    "min": 3,
-    "max": 131
+    "min": 23,
+    "max": 183
   },
   "Honduras": {
     "min": 0,
@@ -193,15 +193,15 @@
   },
   "India": {
     "min": 8,
-    "max": 58
+    "max": 38
   },
   "Indonesia": {
-    "min": 0,
+    "min": 1,
     "max": 34
   },
   "Iran": {
-    "min": 15,
-    "max": 19886
+    "min": 11,
+    "max": 166
   },
   "Iraq": {
     "min": 2,
@@ -229,7 +229,7 @@
   },
   "Kenya": {
     "min": 0,
-    "max": 18
+    "max": 26
   },
   "eSwatini": {
     "min": 0,
@@ -296,8 +296,8 @@
     "max": 3
   },
   "Mozambique": {
-    "min": 5,
-    "max": 37
+    "min": 13,
+    "max": 85
   },
   "Myanmar": {
     "min": 81,
@@ -377,7 +377,7 @@
   },
   "Saudi Arabia": {
     "min": 0,
-    "max": 32
+    "max": 64
   },
   "Senegal": {
     "min": 0,
@@ -397,7 +397,7 @@
   },
   "Somalia": {
     "min": 147,
-    "max": 964
+    "max": 380
   },
   "South Africa": {
     "min": 1,
@@ -441,7 +441,7 @@
   },
   "Togo": {
     "min": 0,
-    "max": 1
+    "max": 0.000001
   },
   "Trinidad and Tobago": {
     "min": 0,
@@ -449,7 +449,7 @@
   },
   "Tunisia": {
     "min": 0,
-    "max": 5
+    "max": 0.000001
   },
   "Turkey": {
     "min": 0,
@@ -460,8 +460,8 @@
     "max": 5
   },
   "Ukraine": {
-    "min": 4725,
-    "max": 8463
+    "min": 4696,
+    "max": 7772
   },
   "United Arab Emirates": {
     "min": 0,
@@ -481,7 +481,7 @@
   },
   "Venezuela": {
     "min": 0,
-    "max": 84
+    "max": 27
   },
   "Yemen": {
     "min": 48,
