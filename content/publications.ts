@@ -9,6 +9,13 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
+    year: 2027,
+    authors: "Liu J & Wang G",
+    title: "Federating Trust: Reputation Scope and Joint Deviations in Multi-Agent Systems",
+    venue: "The 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027), Accepted",
+    abstract: ""
+  },
+  {
     year: 2026,
     authors: "Millard A, Murphy J, Green PL & Maskell S",
     title: "Investigating Batch Inference in a Sequential Monte Carlo Framework for Neural Networks",
