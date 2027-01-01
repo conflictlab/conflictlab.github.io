@@ -514,29 +514,5 @@
   "Chile": {
     "min": 0,
     "max": 2
-  },
-  "Antigua & Barbuda": {
-    "min": 0,
-    "max": 0.000001
-  },
-  "Barbados": {
-    "min": 0,
-    "max": 0.000001
-  },
-  "Costa Rica": {
-    "min": 0,
-    "max": 0.000001
-  },
-  "Greece": {
-    "min": 0,
-    "max": 0.000001
-  },
-  "Malawi": {
-    "min": 0,
-    "max": 0.000001
-  },
-  "Unnamed: 135": {
-    "min": 0,
-    "max": 0.000001
   }
 }

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T10:10:39.817Z",
+  "generatedAt": "2027-01-01T10:53:40.313Z",
   "ok": true,
   "summary": {
     "latestPeriod": "2026-12",
-    "snapshotGeneratedAt": "2026-12-24T10:10:35.638Z",
+    "snapshotGeneratedAt": "2027-01-01T10:53:03.829Z",
     "snapshotAgeDays": 0,
-    "minmaxCountries": 135,
-    "minmaxUpdatedAt": "2026-12-24T10:10:33.230Z",
-    "scenariosUpdatedAt": "2026-12-24T10:10:32.779Z",
-    "scenariosDenormUpdatedAt": "2026-12-24T10:10:33.344Z",
-    "matchesUpdatedAt": "2026-12-24T10:10:34.372Z",
+    "minmaxCountries": 129,
+    "minmaxUpdatedAt": "2027-01-01T10:53:01.183Z",
+    "scenariosUpdatedAt": "2027-01-01T10:53:00.692Z",
+    "scenariosDenormUpdatedAt": "2027-01-01T10:53:01.351Z",
+    "matchesUpdatedAt": "2027-01-01T10:53:02.648Z",
     "gridLatestPeriod": "2026-12",
     "staticApiCandidate": "/api/v1/grid/2026-12/points-m1.json",
     "missingActiveCount": 0
